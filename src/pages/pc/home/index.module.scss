@@ -1,0 +1,66 @@
+.container {
+  height: 100vh;
+  overflow: hidden;
+
+  .header {
+    border-bottom: 1px solid #d0d7de;
+    background-color: #ffffff;
+
+    .headerLeft {
+      font-size: 18px;
+      font-weight: 600;
+      color: #1f2328;
+
+      .menuIcon{
+        font-size: 18px;
+      }
+    }
+
+    .headerRight {
+      text-align: right;
+      font-size: 16px;
+
+      .menuIconRight {
+        font-size: 16px;
+      }
+
+      .userDropdown {
+        cursor: pointer;
+
+        &:hover{
+          color: #1f2328;
+        }
+      }
+    }
+  }
+
+  .sider {
+    height: calc(100vh - 70px);
+    overflow-x: auto;
+  }
+
+  .content {
+    :global(.ant-tabs-nav) {
+      margin-bottom: 0;
+    }
+
+    .tabs {
+      margin: 1rem 1rem 0 1rem;
+    }
+
+    .contentBody {
+      > div:first-child {
+        margin: -1px 1rem 0 1rem;
+        border-top: 0;
+        height: calc(100vh - 170px) !important;
+        overflow-x: auto;
+      }
+    }
+  }
+
+  .footer {
+    text-align: center;
+  }
+}
+
+
